@@ -2,6 +2,9 @@
 
 I'm back for AoC 2024, this time in PHP!
 
+<img width="1071" alt="Screenshot 2024-12-25 at 12 30 29 AM" src="https://github.com/user-attachments/assets/3bd10f08-051c-4488-84c7-c412c9e661e2" />
+
+
 ## Reflections
 
 Went well generally speaking! I can see why people think PHP is a meme language, though there were some very useful functions I liked such as `var_dump` and `str_replace`.
