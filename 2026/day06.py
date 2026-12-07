@@ -38,8 +38,10 @@ def part_1(lines: List[str]) -> int:
             if count == 4:
                 return node
 
+    raise ValueError('No solution for part 1')
 
-def part_2(lines: List[str]) -> int:
+
+def part_2(lines: List[str]) -> str:
     graph = make_graph(lines)
 
     # Compute all-pairs shortest path distance
