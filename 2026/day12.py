@@ -43,14 +43,14 @@ def part_1(lines: List[str]) -> int | float:
         return abs(point_1[0] - point_2[0]) + abs(point_1[1] - point_2[1])
 
     @cache
-    def count_recursive(room: str, depth: int, start_check: Checker, end_check: Checker) -> int | float:
+    def dp(room: str, depth: int, start_check: Checker, end_check: Checker) -> int | float:
         def compute_cost(parent: Point, curr: Point, neighbor: Point) -> int | float:
             incoming = start_check if parent == (-1, -1) else judge_direction(curr, parent)
             outgoing = end_check if neighbor == (-1, -1) else judge_direction(curr, neighbor)
             expansion_room = map_recursive[room][curr[0]][curr[1]]
 
             if depth < TARGET_DEPTH:
-                return count_recursive(expansion_room, depth + 1, incoming, outgoing)
+                return dp(expansion_room, depth + 1, incoming, outgoing)
             else:
                 return 1
 
@@ -82,7 +82,7 @@ def part_1(lines: List[str]) -> int | float:
 
         return float('inf')
 
-    return count_recursive('T', 0, at_left, at_right) - 1
+    return dp('T', 0, at_left, at_right) - 1
 
 
 def part_2(_: List[str]) -> str:
