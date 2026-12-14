@@ -4,7 +4,7 @@ I'm back for AoC 2023, this time in TypeScript!
 
 The later days are more difficult (especially day 20+ for me), and credit is given where due.
 
-<img src="https://i.ibb.co/vs77rCr/finished.png" alt="AoC 2023" width="1200"/>
+<img width="1446" height="1454" alt="image" src="https://github.com/user-attachments/assets/51cae44b-2992-4ce1-bdfe-981a87f9271f" />
 
 ## Input
 All input is read from TXT files under the `inputs/` folder that you need to make prior to executing any code.
