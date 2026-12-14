@@ -11,7 +11,7 @@ My [Advent of Code](https://adventofcode.com/) solutions, organized by year.
 | [2023](2023/) | TypeScript | Complete solutions |
 | [2024](2024/) | PHP | Complete solutions |
 | [2025](2025/) | Perl | Complete solutions |
-| [2026](2026/) | Python | Work in progress |
+| [2026](2026/) | Python | Complete solutions |
 
 Each year's directory contains its solutions and any year-specific setup or notes. The input directory is removed per the [rules](https://www.reddit.com/r/adventofcode/wiki/faqs/copyright/inputs/). See the README in an individual directory when one is available for language and dependency details.
 
