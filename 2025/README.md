@@ -2,8 +2,7 @@
 
 I'm back for AoC 2025, this time in Perl!
 
-<img width="1056" height="681" alt="Screenshot 2025-12-13 at 5 46 49 PM" src="https://github.com/user-attachments/assets/2ab43141-0541-4147-b314-8b1334412c8c" />
-
+<img width="1480" height="1356" alt="image" src="https://github.com/user-attachments/assets/552d04b5-518e-4e98-a43a-c71efd28e58e" />
 
 ## Reflections
 
